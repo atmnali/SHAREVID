@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --panel-bg: #fffaf2;
+  --line: #e9dbc9;
+  --line-strong: #d8c4aa;
+  --text: #201710;
+  --muted: #6c5f51;
+  --accent: #cc5d1f;
+  --accent-deep: #9f4616;
+  --accent-faint: #fff0df;
+  font-family: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 8%, #fff3dc 0%, rgba(255, 243, 220, 0) 42%),
+    radial-gradient(circle at 86% 0%, #e2f0ff 0%, rgba(226, 240, 255, 0) 36%),
+    linear-gradient(140deg, #f1ece5 0%, #f8f5f0 52%, #eef4fb 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
